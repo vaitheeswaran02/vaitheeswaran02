@@ -150,13 +150,11 @@ WordPress
 # 📈 Contribution Graph
 
 <p align="center">
-
-<a href="https://github.com/vaitheeswaran02">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaitheeswaran02&theme=tokyo-night&hide_border=true&area=true" alt="Vaitheeswaran's GitHub Activity Graph"/>
-
-</a>
-
+  <img
+    src="./assets/contribution-graph.svg"
+    alt="Vaitheeswaran's GitHub Contribution Graph"
+    width="100%"
+  />
 </p>
 
 ---
