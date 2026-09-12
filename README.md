@@ -1,14 +1,15 @@
-<h1 align="center"> ✌️ hey, i'm Vaitheeswaran</h1>
+<h1 align="center">✌️ hey, i'm Vaitheeswaran</h1>
 
 <h3 align="center">
- MERN Stack Developer | Generative AI & RAG Developer | IoT Developer
+MERN Stack Developer | Generative AI & RAG Developer | IoT Developer
 </h3>
 
 <p align="center">
-🎓 <b>B.E. Computer Science Engineering</b> at <b>Government College of Technology </b><br>
+🎓 <b>B.E. Computer Science Engineering</b> at <b>Government College of Technology</b><br>
 🤖 Passionate about AI, Machine Learning & Full Stack Development
 </p>
 
+---
 
 # 💻 Languages & Technologies
 
@@ -68,11 +69,14 @@ TypeScript
 </tr>
 </table>
 
+---
+
 # 🛠 Tools I Use
 
 <table align="center">
 
 <tr>
+
 <td align="center">
 <img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" title="VS Code"/><br/>
 VS Code
@@ -92,18 +96,21 @@ Ubuntu
 <img src="https://img.icons8.com/color/48/000000/git.png" title="Git"/><br/>
 Git
 </td>
+
 <td align="center">
-  <img src="https://img.icons8.com/color/48/vercel.png" title="Vercel"/><br/>
-  Vercel
+<img src="https://img.icons8.com/color/48/vercel.png" title="Vercel"/><br/>
+Vercel
 </td>
 
 <td align="center">
 <img src="https://img.icons8.com/material-outlined/48/github.png" title="GitHub"/><br/>
 GitHub
 </td>
+
 </tr>
 
 <tr>
+
 <td align="center">
 <img src="https://img.icons8.com/color/48/000000/mongodb.png" title="MongoDB Compass"/><br/>
 MongoDB Compass
@@ -128,20 +135,29 @@ DeepSeek
 <img src="https://img.icons8.com/color/48/000000/chatgpt.png" title="ChatGPT"/><br/>
 ChatGPT
 </td>
+
 <td align="center">
 <img src="https://img.icons8.com/color/48/000000/wordpress.png" title="WordPress"/><br/>
 WordPress
 </td>
 
-
 </tr>
 
 </table>
 
------
+---
+
 # 📈 Contribution Graph
 
-[![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=vaitheeswaran02&theme=tokyo-night)](https://github.com/vaitheeswaran02)
+<p align="center">
+
+<a href="https://github.com/vaitheeswaran02">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vaitheeswaran02&theme=tokyo-night&hide_border=true&area=true" alt="Vaitheeswaran's GitHub Activity Graph"/>
+
+</a>
+
+</p>
 
 ---
 
@@ -153,10 +169,8 @@ WordPress
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
-<a href="vaitheeswara.devp@gmail.com">
+<a href="mailto:vaitheeswara.devp@gmail.com">
 <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 
 </p>
-
-
