@@ -1,7 +1,7 @@
 <h1 align="center">✌️ hey, i'm Vaitheeswaran</h1>
 
 <h3 align="center">
-MERN Stack Developer | Generative AI & RAG Developer | IoT Developer
+MERN Stack Developer | Generative AI Developer | IoT Developer
 </h3>
 
 <p align="center">
