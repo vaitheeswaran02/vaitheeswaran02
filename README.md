@@ -1,174 +1,38 @@
-<h1 align="center">✌️ hey, i'm Vaitheeswaran</h1>
+# Vaitheeswaran
 
-<h3 align="center">
-MERN Stack Developer | Generative AI Developer | IoT Developer
-</h3>
+**Full-stack developer · React, Node.js and MongoDB**
 
-<p align="center">
-🎓 <b>B.E. Computer Science Engineering</b> at <b>Government College of Technology</b><br>
-🤖 Passionate about AI, Machine Learning & Full Stack Development
-</p>
+[Portfolio](https://portfolio-phi-livid-q2oenwdrhv.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vaitheeswaran02/) · [Email me](mailto:vaitheeswara.devp@gmail.com)
 
----
+I build web applications for online stores and academic teams. My work spans React interfaces, Node.js APIs and the data models behind them. I’ve worked on helping riders find parts for their bike and helping conference organisers coordinate peer review.
 
-# 💻 Languages & Technologies
+## Selected projects
 
-<table align="center">
-<tr>
+### [Bike spare parts store](https://github.com/vaitheeswaran02/E-commerce-)
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/java-coffee-cup-logo.png" title="Java"/><br/>
-Java
-</td>
+Riders can narrow down parts by bike brand, model and category. The cart remembers quantities between visits and turns the selected parts into a WhatsApp enquiry so the customer can check availability before ordering.
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/nodejs.png" title="Node.js"/><br/>
-Node.js
-</td>
+[Explore the React storefront](https://github.com/vaitheeswaran02/E-commerce-/blob/main/bike-spare-ecommerce/frontend/src/pages/Home.jsx) · [Browse the API routes](https://github.com/vaitheeswaran02/E-commerce-/tree/main/bike-spare-ecommerce/backend/routes)
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/express-js.png" title="Express.js"/><br/>
-Express.js
-</td>
+### [Conference management system](https://github.com/vaitheeswaran02/ConfrenceManagment)
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/react-native.png" title="React"/><br/>
-React
-</td>
+A MERN application for the paper review process. Authors submit papers and receive feedback, organisers assign reviewers, and reviewers evaluate submissions. Each role has its own workspace.
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/mongodb.png" title="MongoDB"/><br/>
-MongoDB
-</td>
+### [VELON](https://computer-rho-gilt.vercel.app/) · Fashion storefront prototype
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/mysql-logo.png" title="MySQL"/><br/>
-MySQL
-</td>
+I built this client prototype with HTML, CSS and JavaScript. Shoppers can browse six collections, filter by price and send a product enquiry through WhatsApp. I separated catalogue data from the interface so products can be reordered without breaking saved carts.
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/html-5.png" title="HTML5"/><br/>
-HTML5
-</td>
+[Try the live demo](https://computer-rho-gilt.vercel.app/) · [View source](https://github.com/vaitheeswaran02/computer)
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/css3.png" title="CSS3"/><br/>
-CSS3
-</td>
+## Technical skills
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/javascript.png" title="JavaScript"/><br/>
-JavaScript
-</td>
+| Area | Technologies |
+| --- | --- |
+| Languages | JavaScript, TypeScript, Java |
+| Frontend | React, HTML, CSS |
+| Backend and databases | Node.js, Express, MongoDB, MySQL |
+| Development tools | Git, Postman, Vercel |
 
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/typescript.png" title="TypeScript"/><br/>
-TypeScript
-</td>
+**Education** · B.E. in Computer Science and Engineering, Government College of Technology
 
-</tr>
-</table>
-
----
-
-# 🛠 Tools I Use
-
-<table align="center">
-
-<tr>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/visual-studio-code-2019.png" title="VS Code"/><br/>
-VS Code
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/android-studio--v3.png" title="Android Studio"/><br/>
-Android Studio
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/ubuntu--v1.png" title="Ubuntu"/><br/>
-Ubuntu
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/git.png" title="Git"/><br/>
-Git
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/vercel.png" title="Vercel"/><br/>
-Vercel
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/material-outlined/48/github.png" title="GitHub"/><br/>
-GitHub
-</td>
-
-</tr>
-
-<tr>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/mongodb.png" title="MongoDB Compass"/><br/>
-MongoDB Compass
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/mysql-logo.png" title="MySQL Workbench"/><br/>
-MySQL Workbench
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/dusk/48/postman-api.png" title="Postman"/><br/>
-Postman
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/artificial-intelligence.png" title="DeepSeek"/><br/>
-DeepSeek
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/chatgpt.png" title="ChatGPT"/><br/>
-ChatGPT
-</td>
-
-<td align="center">
-<img src="https://img.icons8.com/color/48/000000/wordpress.png" title="WordPress"/><br/>
-WordPress
-</td>
-
-</tr>
-
-</table>
-
----
-
-# 📈 Contribution Graph
-
-<p align="center">
-  <img
-    src="./assets/contribution-graph.svg"
-    alt="Vaitheeswaran's GitHub Contribution Graph"
-    width="100%"
-  />
-</p>
-
----
-
-# 🌐 Connect With Me
-
-<p align="center">
-
-<a href="https://linkedin.com/in/vaitheeswaran02">
-<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="mailto:vaitheeswara.devp@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
-
-</p>
+I’m interested in full-stack development opportunities and enjoy exploring generative AI and IoT. [Get in touch](mailto:vaitheeswara.devp@gmail.com).
