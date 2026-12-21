@@ -18,4 +18,4 @@ A MERN application for the paper review process. Authors submit papers and recei
 
 ## Contributions
 
-![A rocket firing cyan lasers at my GitHub contribution calendar](./assets/rocket.svg)
+![A purple snake moving across my GitHub contribution calendar](./assets/snake.svg)
