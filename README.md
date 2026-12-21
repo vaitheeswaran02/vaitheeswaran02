@@ -18,11 +18,6 @@ Riders can narrow down parts by bike brand, model and category. The cart remembe
 
 A MERN application for the paper review process. Authors submit papers and receive feedback, organisers assign reviewers, and reviewers evaluate submissions. Each role has its own workspace.
 
-### [VELON](https://computer-rho-gilt.vercel.app/) · Fashion storefront prototype
-
-I built this client prototype with HTML, CSS and JavaScript. Shoppers can browse six collections, filter by price and send a product enquiry through WhatsApp. I separated catalogue data from the interface so products can be reordered without breaking saved carts.
-
-[Try the live demo](https://computer-rho-gilt.vercel.app/) · [View source](https://github.com/vaitheeswaran02/computer)
 
 ## Technical skills
 
