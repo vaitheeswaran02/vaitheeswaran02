@@ -1,10 +1,8 @@
 # Vaitheeswaran
 
-**Full-stack developer · React, Node.js and MongoDB**
+I build websites and IoT solutions. I especially enjoy building web apps that let people monitor and control connected devices.
 
 [Portfolio](https://portfolio-phi-livid-q2oenwdrhv.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vaitheeswaran02/) · [Email me](mailto:vaitheeswara.devp@gmail.com)
-
-I build web applications for online stores and academic teams. My work spans React interfaces, Node.js APIs and the data models behind them. I’ve worked on helping riders find parts for their bike and helping conference organisers coordinate peer review.
 
 ## Selected projects
 
@@ -18,16 +16,6 @@ Riders can narrow down parts by bike brand, model and category. The cart remembe
 
 A MERN application for the paper review process. Authors submit papers and receive feedback, organisers assign reviewers, and reviewers evaluate submissions. Each role has its own workspace.
 
+## Contributions
 
-## Technical skills
-
-| Area | Technologies |
-| --- | --- |
-| Languages | JavaScript, TypeScript, Java |
-| Frontend | React, HTML, CSS |
-| Backend and databases | Node.js, Express, MongoDB, MySQL |
-| Development tools | Git, Postman, Vercel |
-
-**Education** · B.E. in Computer Science and Engineering, Government College of Technology
-
-I’m interested in full-stack development opportunities and enjoy exploring generative AI and IoT. [Get in touch](mailto:vaitheeswara.devp@gmail.com).
+![A purple snake moving across my GitHub contribution calendar](./assets/snake.svg)
